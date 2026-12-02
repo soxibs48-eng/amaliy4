@@ -283,6 +283,7 @@ ul {
   letter-spacing: 0.08em;
   padding: 6px 14px;
   border-radius: 20px;
+  white-space: nowrap;
   color: var(--color-secondary-mid);
   background-color: transparent;
   transition: all var(--transition-fast);
@@ -1048,4 +1049,236 @@ ul {
   .modal-spec-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .inquiry-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .inquiry-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .toast-notification {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
+
+/* 13. Inline Project Inquiry Form */
+.inquiry-form {
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inquiry-form[hidden] {
+  display: none;
+}
+
+.inquiry-form-header h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-dark);
+  margin-bottom: 4px;
+}
+
+.inquiry-form-header p {
+  font-size: 0.8125rem;
+  color: var(--color-secondary-mid);
+}
+
+.inquiry-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-secondary-dark);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  color: var(--color-dark);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  transition: border-color var(--transition-fast);
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--primary-accent);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.inquiry-form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.secondary-btn {
+  padding: 14px 20px;
+  background-color: transparent;
+  color: var(--color-dark);
+  border: 1px solid var(--color-border);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  border-radius: 2px;
+  white-space: nowrap;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.secondary-btn:hover {
+  border-color: var(--color-dark);
+  background-color: #ffffff;
+}
+
+/* 14. Footer Info Modal */
+.footer-info-card {
+  max-width: 600px;
+  padding: 36px 40px;
+}
+
+.footer-info-inner .badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--primary-accent);
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.footer-info-inner h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--color-dark);
+  margin-bottom: 16px;
+}
+
+.footer-modal-body {
+  font-size: 0.9375rem;
+  color: #444444;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-modal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-modal-list li {
+  padding: 12px 14px;
+  background: var(--color-bg-light);
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.footer-modal-list strong {
+  color: var(--color-dark);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.password-demo-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.password-demo-form input {
+  flex: 1;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+}
+
+.password-demo-form input:focus {
+  outline: none;
+  border-color: var(--primary-accent);
+}
+
+.password-demo-form .primary-btn {
+  width: auto;
+  padding: 12px 22px;
+}
+
+.error-code-display {
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--primary-accent);
+  line-height: 1;
+}
+
+/* 15. Toast Notification */
+.toast-notification {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  max-width: 420px;
+  background: var(--color-dark);
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 4px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1200;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity var(--transition-smooth), transform var(--transition-smooth);
+}
+
+.toast-notification.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.toast-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary-accent);
+  flex-shrink: 0;
+}
+
+.toast-message {
+  font-size: 0.875rem;
+  line-height: 1.45;
 }

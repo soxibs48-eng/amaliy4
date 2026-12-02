@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DWEL® — Architecture & Spatial Design</title>
-  <meta name="description" content="DWEL® is a contemporary architectural and interior design studio crafting timeless residential spaces in harmony with nature.">
+  <title>DWEL® — Arxitektura va Makon Dizayni</title>
+  <meta name="description" content="DWEL® — tabiat bilan uyg'unlikda zamonaviy va barqaror turar-joy makonlarini yaratuvchi xalqaro arxitektura va interyer dizayni studiyasi.">
   
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
@@ -19,18 +19,18 @@
 </head>
 <body>
 
-  <!-- Top Navigation Header -->
+  <!-- Yuqori navigatsiya paneli -->
   <header class="site-header" id="header">
     <div class="header-container">
       <a href="#hero" class="brand-logo" id="brand-logo">DWEL®</a>
       
-      <nav class="nav-menu" id="nav-menu">
-        <a href="#projects" class="nav-link active" id="nav-projects">PROJECTS</a>
-        <button type="button" class="nav-link nav-btn" id="open-info-btn">INFO</button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Asosiy navigatsiya">
+        <a href="#projects" class="nav-link active" id="nav-projects">LOYIHALAR</a>
+        <button type="button" class="nav-link nav-btn" id="open-info-btn">MA'LUMOT</button>
       </nav>
 
-      <!-- Mobile Hamburger Button -->
-      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+      <!-- Mobil menyu tugmasi -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Navigatsiya menyusini ochish" aria-expanded="false">
         <span></span>
         <span></span>
       </button>
@@ -38,16 +38,16 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Bosh sahifa (Hero) bo'limi -->
     <section class="hero-section" id="hero">
       <div class="site-container">
         <div class="hero-media-wrapper" id="hero-media-wrapper">
-          <img src="images/hero.png" alt="DWEL Studio Architectural Showcase" class="hero-cover-img" id="hero-cover-img" loading="eager">
+          <img src="images/hero.png" alt="DWEL studiyasi arxitektura ko'rgazmasi" class="hero-cover-img" id="hero-cover-img" loading="eager">
           
-          <!-- Play Trigger Button -->
-          <button class="play-button" id="play-video-btn" aria-label="Play DWEL Architecture Film">
+          <!-- Video ijro etish tugmasi -->
+          <button class="play-button" id="play-video-btn" aria-label="DWEL arxitektura filmini ijro etish">
             <span class="play-icon-box">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="play-svg">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="play-svg" aria-hidden="true">
                 <path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.78-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14z"/>
               </svg>
             </span>
@@ -56,160 +56,160 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Loyihalar bo'limi -->
     <section class="projects-section" id="projects">
       <div class="site-container">
         
         <div class="section-header">
-          <h1 class="section-title">PROJECTS</h1>
-          <div class="projects-filter-bar">
-            <button class="filter-btn active" data-filter="all">ALL (10)</button>
-            <button class="filter-btn" data-filter="residential">RESIDENTIAL</button>
-            <button class="filter-btn" data-filter="retreat">RETREAT</button>
-            <button class="filter-btn" data-filter="waterfront">WATERFRONT</button>
+          <h1 class="section-title">LOYIHALAR</h1>
+          <div class="projects-filter-bar" role="group" aria-label="Loyihalarni toifa bo'yicha saralash">
+            <button class="filter-btn active" data-filter="all">BARCHASI (10)</button>
+            <button class="filter-btn" data-filter="residential">TURAR-JOY</button>
+            <button class="filter-btn" data-filter="retreat">DAM OLISH</button>
+            <button class="filter-btn" data-filter="waterfront">SOHIL BO'YI</button>
           </div>
         </div>
 
-        <!-- 2-Column Projects Grid -->
+        <!-- 2 ustunli loyihalar to'ri -->
         <div class="projects-grid" id="projects-grid">
           
-          <!-- Item 1: Village Pt -->
-          <article class="project-card" data-category="retreat" data-id="village-pt">
+          <!-- 1-loyiha: Village Pt -->
+          <article class="project-card" data-category="retreat" data-id="village-pt" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/village_pt.png" alt="Village Pt Architecture by DWEL" loading="lazy">
+              <img src="images/village_pt.png" alt="DWEL tomonidan loyihalashtirilgan Village Pt majmuasi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Village Pt</h2>
-              <span class="project-location">Aspen, Colorado • 2024</span>
+              <span class="project-location">Aspen, Kolorado (AQSH) • 2024</span>
             </div>
           </article>
 
-          <!-- Item 2: Franklin -->
-          <article class="project-card" data-category="waterfront" data-id="franklin">
+          <!-- 2-loyiha: Franklin -->
+          <article class="project-card" data-category="waterfront" data-id="franklin" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/franklin.png" alt="Franklin Waterfront Villa by DWEL" loading="lazy">
+              <img src="images/franklin.png" alt="DWEL tomonidan loyihalashtirilgan Franklin sohil bo'yi villasi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Franklin</h2>
-              <span class="project-location">Miami, Florida • 2024</span>
+              <span class="project-location">Mayami, Florida (AQSH) • 2024</span>
             </div>
           </article>
 
-          <!-- Item 3: Henderson -->
-          <article class="project-card" data-category="residential" data-id="henderson">
+          <!-- 3-loyiha: Henderson -->
+          <article class="project-card" data-category="residential" data-id="henderson" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/henderson.png" alt="Henderson Modern Estate by DWEL" loading="lazy">
+              <img src="images/henderson.png" alt="DWEL tomonidan loyihalashtirilgan Henderson zamonaviy qarorgohi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Henderson</h2>
-              <span class="project-location">Austin, Texas • 2023</span>
+              <span class="project-location">Ostin, Texas (AQSH) • 2023</span>
             </div>
           </article>
 
-          <!-- Item 4: Hazelwood -->
-          <article class="project-card" data-category="residential" data-id="hazelwood">
+          <!-- 4-loyiha: Hazelwood -->
+          <article class="project-card" data-category="residential" data-id="hazelwood" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/hazelwood.png" alt="Hazelwood Contemporary Residence by DWEL" loading="lazy">
+              <img src="images/hazelwood.png" alt="DWEL tomonidan loyihalashtirilgan Hazelwood turar-joy majmuasi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Hazelwood</h2>
-              <span class="project-location">Melbourne, Australia • 2023</span>
+              <span class="project-location">Melburn, Avstraliya • 2023</span>
             </div>
           </article>
 
-          <!-- Item 5: Martin St -->
-          <article class="project-card" data-category="retreat" data-id="martin-st">
+          <!-- 5-loyiha: Martin St -->
+          <article class="project-card" data-category="retreat" data-id="martin-st" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/martin_st.png" alt="Martin St Desert Pavilion by DWEL" loading="lazy">
+              <img src="images/martin_st.png" alt="DWEL tomonidan loyihalashtirilgan Martin St cho'l pavilyoni" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Martin St</h2>
-              <span class="project-location">Palm Springs, California • 2023</span>
+              <span class="project-location">Palm-Springs, Kaliforniya (AQSH) • 2023</span>
             </div>
           </article>
 
-          <!-- Item 6: Concord -->
-          <article class="project-card" data-category="waterfront" data-id="concord">
+          <!-- 6-loyiha: Concord -->
+          <article class="project-card" data-category="waterfront" data-id="concord" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/concord.png" alt="Concord Lakeside Villa by DWEL" loading="lazy">
+              <img src="images/concord.png" alt="DWEL tomonidan loyihalashtirilgan Concord ko'l bo'yi villasi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Concord</h2>
-              <span class="project-location">Lake Como, Italy • 2022</span>
+              <span class="project-location">Komo ko'li, Italiya • 2022</span>
             </div>
           </article>
 
-          <!-- Item 7: Houston St -->
-          <article class="project-card" data-category="residential" data-id="houston-st">
+          <!-- 7-loyiha: Houston St -->
+          <article class="project-card" data-category="residential" data-id="houston-st" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/houston_st.png" alt="Houston St Modernist Home by DWEL" loading="lazy">
+              <img src="images/houston_st.png" alt="DWEL tomonidan loyihalashtirilgan Houston St modernistik uyi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Houston St</h2>
-              <span class="project-location">Santa Barbara, California • 2022</span>
+              <span class="project-location">Santa-Barbara, Kaliforniya (AQSH) • 2022</span>
             </div>
           </article>
 
-          <!-- Item 8: Hillsboro -->
-          <article class="project-card" data-category="retreat" data-id="hillsboro">
+          <!-- 8-loyiha: Hillsboro -->
+          <article class="project-card" data-category="retreat" data-id="hillsboro" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/hillsboro.png" alt="Hillsboro Hilltop Sanctuary by DWEL" loading="lazy">
+              <img src="images/hillsboro.png" alt="DWEL tomonidan loyihalashtirilgan Hillsboro tepalik maskani" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Hillsboro</h2>
-              <span class="project-location">Portland, Oregon • 2022</span>
+              <span class="project-location">Portlend, Oregon (AQSH) • 2022</span>
             </div>
           </article>
 
-          <!-- Item 9: Willow Ave -->
-          <article class="project-card" data-category="residential" data-id="willow-ave">
+          <!-- 9-loyiha: Willow Ave -->
+          <article class="project-card" data-category="residential" data-id="willow-ave" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/willow_ave.png" alt="Willow Ave Minimalist Architecture by DWEL" loading="lazy">
+              <img src="images/willow_ave.png" alt="DWEL tomonidan loyihalashtirilgan Willow Ave minimalist uyi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Willow Ave</h2>
-              <span class="project-location">Seattle, Washington • 2021</span>
+              <span class="project-location">Sietl, Vashington (AQSH) • 2021</span>
             </div>
           </article>
 
-          <!-- Item 10: Brentwood -->
-          <article class="project-card" data-category="retreat" data-id="brentwood">
+          <!-- 10-loyiha: Brentwood -->
+          <article class="project-card" data-category="retreat" data-id="brentwood" tabindex="0">
             <div class="project-thumbnail">
-              <img src="images/brentwood.png" alt="Brentwood Timber Chalet by DWEL" loading="lazy">
+              <img src="images/brentwood.png" alt="DWEL tomonidan loyihalashtirilgan Brentwood yog'och shalesi" loading="lazy">
               <div class="project-hover-overlay">
-                <span class="view-project-label">EXPLORE PROJECT →</span>
+                <span class="view-project-label">LOYIHANI KO'RISH →</span>
               </div>
             </div>
             <div class="project-meta">
               <h2 class="project-title">Brentwood</h2>
-              <span class="project-location">British Columbia, Canada • 2021</span>
+              <span class="project-location">Britaniya Kolumbiyasi, Kanada • 2021</span>
             </div>
           </article>
 
@@ -218,39 +218,39 @@
     </section>
   </main>
 
-  <!-- Site Footer Matching Figma Spec -->
+  <!-- Sayt quyi qismi (Footer) -->
   <footer class="site-footer" id="footer">
     <div class="site-container footer-container">
       
-      <!-- Footer Left Meta -->
+      <!-- Chap meta ma'lumotlar -->
       <div class="footer-left">
         <p class="copyright">© DWEL</p>
-        <p class="powered-by">Powered by <a href="https://webflow.com" target="_blank" rel="noopener noreferrer">Webflow</a> .</p>
+        <p class="powered-by">Platforma: <a href="https://webflow.com" target="_blank" rel="noopener noreferrer">Webflow</a> asosida.</p>
       </div>
 
-      <!-- Footer Columns Navigation -->
+      <!-- Footer ustunlari -->
       <div class="footer-links-group">
-        <!-- Col 1 -->
+        <!-- 1-ustun -->
         <div class="footer-col">
           <ul class="footer-nav-list">
-            <li><a href="#password" class="footer-link" id="link-password">Password</a></li>
-            <li><a href="#404" class="footer-link" id="link-404">404</a></li>
+            <li><a href="#password" class="footer-link" id="link-password" data-footer-modal="password">Himoyalangan bo'lim</a></li>
+            <li><a href="#404" class="footer-link" id="link-404" data-footer-modal="404">404 sahifasi</a></li>
           </ul>
         </div>
 
-        <!-- Col 2 -->
+        <!-- 2-ustun -->
         <div class="footer-col">
           <ul class="footer-nav-list">
-            <li><a href="#licenses" class="footer-link" id="link-licenses">Licenses</a></li>
-            <li><a href="#style-guide" class="footer-link" id="link-styleguide">Style Guide</a></li>
-            <li><a href="#changelog" class="footer-link" id="link-changelog">Changelog</a></li>
+            <li><a href="#licenses" class="footer-link" id="link-licenses" data-footer-modal="licenses">Litsenziyalar</a></li>
+            <li><a href="#style-guide" class="footer-link" id="link-styleguide">Uslub qo'llanmasi</a></li>
+            <li><a href="#changelog" class="footer-link" id="link-changelog" data-footer-modal="changelog">O'zgarishlar tarixi</a></li>
           </ul>
         </div>
 
-        <!-- Col 3 -->
+        <!-- 3-ustun -->
         <div class="footer-col">
           <ul class="footer-nav-list">
-            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-link" id="link-twitter">Twitter</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-link" id="link-twitter">X (Twitter)</a></li>
             <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link" id="link-instagram">Instagram</a></li>
           </ul>
         </div>
@@ -259,147 +259,173 @@
     </div>
   </footer>
 
-  <!-- Project Detail Lightbox Modal -->
-  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+  <!-- Loyiha tafsilotlari modali -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-card">
-      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Project Modal">&times;</button>
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Loyiha oynasini yopish">&times;</button>
       <div class="modal-content-scroll">
         <div class="modal-img-wrapper">
           <img src="" alt="" id="modal-project-img">
         </div>
         <div class="modal-body">
           <div class="modal-header-meta">
-            <span class="modal-badge" id="modal-badge">RETREAT</span>
+            <span class="modal-badge" id="modal-badge">DAM OLISH</span>
             <span class="modal-year" id="modal-year">2024</span>
           </div>
           <h2 class="modal-title" id="modal-title">Village Pt</h2>
-          <p class="modal-location" id="modal-location">Aspen, Colorado</p>
+          <p class="modal-location" id="modal-location">Aspen, Kolorado (AQSH)</p>
           <div class="modal-divider"></div>
           <p class="modal-description" id="modal-desc">
-            Nestled amid tranquil pine forests, Village Pt exemplifies DWEL's core philosophy of quiet luxury and spatial harmony. The cantilevered structure frames panoramic valley vistas while sustainable cedar timber and obsidian zinc cladding age gracefully alongside the surrounding ecosystem.
+            Aspenning sokin qarag'ay o'rmonlari bag'rida joylashgan Village Pt loyihasi DWEL studiyasining nafis minimalizm va makon uyg'unligi falsafasini yaqqol namoyon etadi.
           </p>
           <div class="modal-spec-grid">
             <div class="spec-item">
-              <span class="spec-label">Area</span>
+              <span class="spec-label">Maydon</span>
               <strong class="spec-value" id="modal-area">480 m²</strong>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Lead Architect</span>
+              <span class="spec-label">Bosh arxitektor</span>
               <strong class="spec-value" id="modal-architect">Elena Rostova</strong>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Materials</span>
-              <strong class="spec-value" id="modal-materials">Zinc, Timber, Glass</strong>
+              <span class="spec-label">Materiallar</span>
+              <strong class="spec-value" id="modal-materials">Rux, Kedr yog'ochi, Shisha</strong>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Status</span>
-              <strong class="spec-value" id="modal-status">Completed</strong>
+              <span class="spec-label">Holati</span>
+              <strong class="spec-value" id="modal-status">Yakunlangan</strong>
             </div>
           </div>
+
           <div class="modal-actions">
-            <button class="primary-btn" id="inquire-btn">INQUIRE ABOUT THIS PROJECT</button>
+            <button type="button" class="primary-btn" id="inquire-btn">USHBU LOYIHA BO'YICHA SO'ROV YUBORISH</button>
           </div>
+
+          <!-- Ichki so'rov formasi -->
+          <form class="inquiry-form" id="inquiry-form" hidden>
+            <div class="inquiry-form-header">
+              <h3>Loyiha bo'yicha murojaat</h3>
+              <p id="inquiry-project-note">Mutaxassislarimiz sizga 24 soat ichida javob beradi.</p>
+            </div>
+            <div class="inquiry-form-row">
+              <div class="form-field">
+                <label for="inquiry-name">Ism-familiyangiz</label>
+                <input type="text" id="inquiry-name" name="name" placeholder="Masalan: Azizbek Karimov" required>
+              </div>
+              <div class="form-field">
+                <label for="inquiry-contact">Elektron pochta yoki telefon</label>
+                <input type="text" id="inquiry-contact" name="contact" placeholder="example@mail.uz / +998 90 ..." required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="inquiry-message">Izoh yoki savolingiz</label>
+              <textarea id="inquiry-message" name="message" rows="3" placeholder="Loyiha rejasi, byudjeti yoki hamkorlik shartlari bo'yicha qisqacha yozing..." required></textarea>
+            </div>
+            <div class="inquiry-form-actions">
+              <button type="button" class="secondary-btn" id="inquiry-cancel-btn">BEKOR QILISH</button>
+              <button type="submit" class="primary-btn">SO'ROVNI YUBORISH</button>
+            </div>
+          </form>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Video Player Modal -->
-  <div class="video-modal-overlay" id="video-modal" aria-hidden="true">
+  <!-- Video pleyer modali -->
+  <div class="video-modal-overlay" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
     <div class="video-modal-card">
-      <button class="video-close-btn" id="video-close-btn" aria-label="Close Video">&times;</button>
+      <button class="video-close-btn" id="video-close-btn" aria-label="Videoni yopish">&times;</button>
       <div class="video-container">
-        <!-- Native responsive video with fallbacks -->
         <video id="architecture-video" controls playsinline poster="images/hero.png">
           <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
-          Your browser does not support HTML5 video.
+          Brauzeringiz HTML5 video formatini qo'llab-quvvatlamaydi.
         </video>
       </div>
       <div class="video-caption-bar">
-        <h4>DWEL® Spatial Vision</h4>
-        <p>A meditative study of timber, light, and landscape architecture.</p>
+        <h4 id="video-modal-title">DWEL® Makon Falsafasi</h4>
+        <p>Yog'och, tabiiy yorug'lik va landshaft arxitekturasi uyg'unligi haqidagi vizual tadqiqot.</p>
       </div>
     </div>
   </div>
 
-  <!-- Info / About Slide-Over Drawer -->
-  <aside class="info-drawer" id="info-drawer" aria-hidden="true">
+  <!-- Ma'lumot / Biz haqimizda yon paneli -->
+  <aside class="info-drawer" id="info-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="DWEL studiyasi haqida ma'lumot">
     <div class="drawer-header">
-      <span class="drawer-brand">DWEL® STUDIO</span>
-      <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Info Panel">&times;</button>
+      <span class="drawer-brand">DWEL® STUDIYASI</span>
+      <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Ma'lumot panelini yopish">&times;</button>
     </div>
     <div class="drawer-content">
       <section class="drawer-section">
-        <h3 class="drawer-title">ABOUT DWEL</h3>
+        <h3 class="drawer-title">BIZ HAQIMIZDA</h3>
         <p class="drawer-text">
-          DWEL® is an international architecture and spatial design practice founded in 2018. We operate at the intersection of minimalist aesthetics, human comfort, and environmental mindfulness.
+          DWEL® — 2018-yilda tashkil etilgan xalqaro arxitektura va makon dizayni studiyasi. Biz minimalist estetika, inson qulayligi va ekologik mas'uliyat uyg'unligida noyob loyihalar yaratamiz.
         </p>
         <p class="drawer-text">
-          Every commission is approached as a bespoke dialogue between the client's aspirations and the raw genius loci of the site.
+          Har bir buyurtma mijozning individual ehtiyojlari hamda hududning tabiiy ruhi («genius loci») o'rtasidagi samimiy muloqot sifatida ko'rib chiqiladi.
         </p>
       </section>
 
       <section class="drawer-section">
-        <h3 class="drawer-title">DESIGN VALUES</h3>
+        <h3 class="drawer-title">DIZAYN QADRIYATLARI</h3>
         <ul class="values-list">
-          <li><strong>Clarity:</strong> Distilling complexity into pure, expressive architectural forms.</li>
-          <li><strong>Nature Integration:</strong> Blurring boundaries between interior sanctuaries and natural landscapes.</li>
-          <li><strong>Permanence:</strong> Selecting authentic materials that patinate beautifully over decades.</li>
+          <li><strong>Aniqlik:</strong> Murakkab me'moriy vazifalarni sof, tushunarli va ifodali shakllarga keltirish.</li>
+          <li><strong>Tabiat bilan uyg'unlik:</strong> Ichki yashash makonlari va tashqi tabiiy manzara o'rtasidagi chegarani yumshatish.</li>
+          <li><strong>Barqarorlik:</strong> Yillar o'tishi bilan o'z sifatini saqlab, yanada jozibali ko'rinish kasb etadigan tabiiy materiallarni tanlash.</li>
         </ul>
       </section>
 
       <section class="drawer-section">
-        <h3 class="drawer-title">GLOBAL STUDIOS</h3>
+        <h3 class="drawer-title">XALQARO STUDIYALAR</h3>
         <div class="studio-address">
           <strong>Oslo</strong>
-          <p>Dronningens gate 14, 0152 Oslo, Norway</p>
+          <p>Dronningens gate 14, 0152 Oslo, Norvegiya</p>
         </div>
         <div class="studio-address">
           <strong>London</strong>
-          <p>42 Berkeley Square, Mayfair, London W1J 5AW</p>
+          <p>42 Berkeley Square, Mayfair, London W1J 5AW, Buyuk Britaniya</p>
         </div>
         <div class="studio-address">
-          <strong>Zurich</strong>
-          <p>Rämistrasse 101, 8092 Zürich, Switzerland</p>
+          <strong>Syurix</strong>
+          <p>Rämistrasse 101, 8092 Syurix, Shveytsariya</p>
         </div>
       </section>
 
       <section class="drawer-section">
-        <h3 class="drawer-title">PRESS & INQUIRIES</h3>
-        <p class="drawer-text">For commissions, lectures, and press requests:</p>
+        <h3 class="drawer-title">ALOQA</h3>
+        <p class="drawer-text">Loyiha buyurtmalari, ma'ruzalar va matbuot murojaatlari uchun:</p>
         <a href="mailto:contact@dwel-studio.com" class="drawer-email">contact@dwel-studio.com</a>
       </section>
     </div>
   </aside>
 
-  <!-- Interactive Style Guide Modal (matching the Figma Cover Tokens) -->
-  <div class="modal-overlay" id="styleguide-modal" aria-hidden="true">
+  <!-- Uslub qo'llanmasi modali -->
+  <div class="modal-overlay" id="styleguide-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="styleguide-title">
     <div class="modal-card styleguide-card">
-      <button class="modal-close-btn" id="styleguide-close-btn">&times;</button>
+      <button class="modal-close-btn" id="styleguide-close-btn" aria-label="Uslub qo'llanmasini yopish">&times;</button>
       <div class="styleguide-inner">
         <div class="styleguide-header">
-          <span class="badge">FIGMA DESIGN TOKENS</span>
-          <h2>DWEL Brand & Style System</h2>
+          <span class="badge">FIGMA DIZAYN TOKENLARI</span>
+          <h2 id="styleguide-title">DWEL Brend va Uslub Tizimi</h2>
         </div>
         
         <div class="styleguide-grid">
           <div class="sg-column">
-            <h3>Typography</h3>
+            <h3>Tipografiya</h3>
             <div class="font-preview-box">
               <span class="font-huge">Aa</span>
               <h4>Poppins</h4>
-              <p class="font-samples">Regular (400), Medium (500), SemiBold (600)</p>
-              <p class="font-alphabet">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</p>
+              <p class="font-samples">Muntazam (400), O'rta (500), Yarim qalin (600)</p>
+              <p class="font-alphabet">Aa Bb Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Xx Yy Zz Oʻ Gʻ Sh Ch</p>
             </div>
           </div>
 
           <div class="sg-column">
-            <h3>Color Palette</h3>
+            <h3>Ranglar Palitrasi</h3>
             
             <div class="color-item">
               <div class="color-swatch" style="background-color: #DE943D;"></div>
               <div class="color-info">
-                <strong>Primary Accent</strong>
+                <strong>Asosiy urg'u rangi</strong>
                 <code>#DE943D</code>
               </div>
             </div>
@@ -407,7 +433,7 @@
             <div class="color-item">
               <div class="color-swatch" style="background-color: #111111;"></div>
               <div class="color-info">
-                <strong>Primary Dark</strong>
+                <strong>Asosiy to'q rang</strong>
                 <code>#111111</code>
               </div>
             </div>
@@ -415,7 +441,7 @@
             <div class="color-item">
               <div class="color-swatch" style="background-color: #888888;"></div>
               <div class="color-info">
-                <strong>Secondary Mid</strong>
+                <strong>Ikkilamchi o'rta rang</strong>
                 <code>#888888</code>
               </div>
             </div>
@@ -423,7 +449,7 @@
             <div class="color-item">
               <div class="color-swatch" style="background-color: #AAAAAA;"></div>
               <div class="color-info">
-                <strong>Secondary Light</strong>
+                <strong>Ikkilamchi och rang</strong>
                 <code>#AAAAAA</code>
               </div>
             </div>
@@ -431,7 +457,7 @@
             <div class="color-item">
               <div class="color-swatch" style="background-color: #F9F9F9; border: 1px solid #ddd;"></div>
               <div class="color-info">
-                <strong>Background Canvas</strong>
+                <strong>Fon rangi</strong>
                 <code>#F9F9F9</code>
               </div>
             </div>
@@ -439,6 +465,25 @@
         </div>
       </div>
     </div>
+  </div>
+
+  <!-- Footer qo'shimcha ma'lumotlar modali (Himoyalangan bo'lim, 404, Litsenziyalar, O'zgarishlar tarixi) -->
+  <div class="modal-overlay" id="footer-info-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="footer-modal-title">
+    <div class="modal-card footer-info-card">
+      <button class="modal-close-btn" id="footer-modal-close-btn" aria-label="Ma'lumot oynasini yopish">&times;</button>
+      <div class="footer-info-inner">
+        <span class="badge" id="footer-modal-badge">MA'LUMOT</span>
+        <h2 id="footer-modal-title">Sarlavha</h2>
+        <div class="modal-divider"></div>
+        <div class="footer-modal-body" id="footer-modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bildirishnoma (Toast) -->
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-indicator" aria-hidden="true"></span>
+    <span class="toast-message" id="toast-message"></span>
   </div>
 
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
